@@ -205,7 +205,6 @@ REPOSITORY_NAME/
 ├── Student_Performance_Prediction_And_Management_System.java   # Full source code
 ├── README.md                                                   # Project documentation
 ├── .gitignore                                                  # Ignores compiled .class files
-└── LICENSE                                                     # License text (add YOUR_LICENSE)
 ```
 
 All classes currently live in one source file:
@@ -266,15 +265,9 @@ For larger changes, please open an issue first to discuss the idea.
 
 ---
 
-## License
-
-This project is licensed under the **YOUR_LICENSE** license. See the [LICENSE](LICENSE) file for details.
-
----
-
 ## Contact / Support
 
-- **Maintainer:** YOUR_NAME
-- **GitHub:** [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-- **Email:** YOUR_EMAIL@example.com
-- **Bugs and feature requests:** open an issue at `https://github.com/YOUR_GITHUB_USERNAME/REPOSITORY_NAME/issues`
+- **Maintainer:** Neel Halani
+- **GitHub:** (https://github.com/neelhalani15)
+- **Email:** neelhalani15@gmail.com
+- **Bugs and feature requests:** open an issue at `https://github.com/neelhalani15/Student_Performance_Prediction_and_Management_System/issues`
